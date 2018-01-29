@@ -9,9 +9,10 @@ EhTagBuilder 简称 "ETB"。
 1. 用户脚本扩展，用于安装 EhTagBuilder，从翻译数据库生成 CSS。
    * [![](https://www.mozilla.org/media/img/firefox/favicon.dc6635050bf5.ico)FireFox](http://www.firefox.com) 安装 [![](https://github.com/greasemonkey/greasemonkey/raw/master/skin/icon32.png)GreaseMonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) 扩展。
    * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium 系安装 [![](https://addons.cdn.mozilla.net/user-media/addon_icons/683/683490-64.png?modified=1463757971)Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=zh-CN) 扩展。
-2. 用户样式扩展，用于运行执行翻译的 CSS。
-   * 安装 [![](https://addons.cdn.mozilla.net/user-media/addon_icons/2/2108-64.png?modified=1453837884)Stylish](https://userstyles.org/) 扩展（两浏览器都有，见网页底部）。
-
+2. 用户样式扩展，用于运行执行翻译的 CSS。（因为公司被收购后的隐私安全原因，现已不推荐新版Stylish，改用原Stylish开源分支Stylus）
+   * ![](https://www.mozilla.org/media/img/firefox/favicon.e6bb0e59df3d.ico)FireFox 安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/814/814814-32.png?modified=1513644252)Stylus](https://addons.mozilla.org/zh-CN/firefox/addon/styl-us/)扩展。
+   * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium系、Vivaldi安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/814/814814-32.png?modified=1513644252)Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)扩展。 
+   * 其他浏览器见[![](https://cdn.add0n.com/icons/stylus32.png)Stylus官网](https://add0n.com/stylus.html)页面底部，或者你直接在浏览器扩展商店搜，实在找不到也可以用![](https://addons.cdn.mozilla.net/user-media/addon_icons/2/2108-32.png?modified=1510496050)Stylish。
 
 
 ## 使用方法
