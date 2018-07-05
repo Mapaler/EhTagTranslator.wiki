@@ -31,25 +31,13 @@ EhTagBuilder 简称 "ETB"。
 你甚至还可以自己不安装，在别人安装了的电脑上生成 CSS 安装到自己的浏览器。
 
 ### 安装 CSS
-
-火狐安装方式如下 
-
-* 在 Stylish 菜单中选择“编写新样式”-“空白样式...”。  
-  ![新建空白](http://ww2.sinaimg.cn/large/6c84b2d6gw1f3smf9bgt9j20tt0fbgr4.jpg)   
-  然后复制生成的 CSS 文本，粘贴到编辑框中。之后将样式命名为“EhTagTranslator”（或者你自己喜爱的其他名字）即可。  
-  ![粘贴代码](http://ww3.sinaimg.cn/large/6c84b2d6gw1f3sn1uyx5tj20io0dtq6z.jpg)
-* 还有一种方法，复制“直接下载 CSS 文件”的链接地址，然后在附加组件管理器中选择“从 URL 安装...”。之后将样式命名为“EhTagTranslator”（或者你自己喜爱的其他名字）即可。  
-  ![从URL安装](http://ww4.sinaimg.cn/large/6c84b2d6gw1f3sme5420dj20pb0f8tdz.jpg)
-
-Chrome 需要新建一个样式，然后选择导入 Mozilla 格式。  
+Stylus新建一个样式，然后选择导入 Mozilla 格式。  
 ![输出窗口](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/project-document/images/etb-chrome.png)
 
 ### 更新数据库
 在本项目页面重新获取数据库生成CSS
 
-在“工具栏按钮”上或者“附加组件管理器”中，点击右键选择编辑，然后替换新的代码保存即可。  
-![按钮上](http://ww1.sinaimg.cn/large/6c84b2d6gw1f3smv77s1hj207k078gmn.jpg)  
-![附加组件管理器上](http://ww2.sinaimg.cn/large/6c84b2d6gw1f3smvltaadj20dv05bwex.jpg)  
+编辑原有的CSS样式，仍然选择导入 Mozilla 格式，然后选择覆盖即可。
 
 在同一页面上不会重复获取数据库，需要重新获取数据库先刷新页面再获取。  
 Wiki 编辑者在保存 Wiki 页面的时候就刷新了，不需重复刷新。若不确定，观察运行程序是否会出现获取进度窗口即可。
