@@ -31,13 +31,13 @@ EhTagBuilder 简称 "ETB"。
 你甚至还可以自己不安装，在别人安装了的电脑上生成 CSS 安装到自己的浏览器。
 
 ### 安装 CSS
-Stylus新建一个样式，然后选择导入 Mozilla 格式。  
+Stylus 新建一个样式，然后选择导入 Mozilla 格式。  
 ![输出窗口](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/project-document/images/etb-chrome.png)
 
 ### 更新数据库
-在本项目页面重新获取数据库生成CSS
+在本项目页面重新获取数据库生成 CSS
 
-编辑原有的CSS样式，仍然选择导入 Mozilla 格式，然后选择覆盖即可。
+编辑原有的 CSS 样式，仍然选择导入 Mozilla 格式，然后选择覆盖即可。
 
 在同一页面上不会重复获取数据库，需要重新获取数据库先刷新页面再获取。  
 Wiki 编辑者在保存 Wiki 页面的时候就刷新了，不需重复刷新。若不确定，观察运行程序是否会出现获取进度窗口即可。
