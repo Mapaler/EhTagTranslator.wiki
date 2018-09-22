@@ -27,8 +27,10 @@ EhTagSyringe 是 EhTagTranslator 主项目下走功能全面、开箱即用路�
 
 ## 安装方法
 1. 用户脚本扩展，用于安装 EhTagSyringe。
-   * FireFox 安装 [GreaseMonkey](http://www.greasespot.net/) 扩展。
-   * Chrome 安装 [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=zh-CN) 扩展。
+   * ![](https://www.mozilla.org/media/img/firefox/favicon.e6bb0e59df3d.ico)FireFox 56 及以前安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/0/748-32.png)GreaseMonkey 3.17版本](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/versions/)，或 [Tampermonkey](https://addons.mozilla.org/zh-CN/firefox/addon/tampermonkey/)扩展。
+   * ![](https://www.mozilla.org/media/img/firefox/favicon.e6bb0e59df3d.ico)FireFox 57以后安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/683/683490-32.png)Tampermonkey](https://addons.mozilla.org/zh-CN/firefox/addon/tampermonkey/)扩展，未对GreaseMonkey 4.x进行测试。  
+   * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium系安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/683/683490-32.png?modified=1510244421)Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=zh-CN)扩展。  
+   > 注：浏览器原生及暴力猴等其他扩展不支持跨域访问插件，如果发生问题建议换成Tampermonkey扩展试试。
 1. 安装 EhTagSyringe
    * [访问 SleazyFork 来安装 "EhTagSyringe" 脚本](https://sleazyfork.org/scripts/33136)
 1. 获取/更新翻译数据
