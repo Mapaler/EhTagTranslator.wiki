@@ -1,17 +1,19 @@
 ﻿# E 绅士标签构建者
 EhTagBuilder 简称 "ETB"。
 
-翻译实现方式：ETB 先获取 Wiki 数据库网页，获得翻译数据，生成对应格式的 CSS 代码，再由 Stylish 扩展附加到 E 绅士网页上。
+翻译实现方式：ETB 先获取 Wiki 数据库网页，获得翻译数据，生成对应格式的 CSS 代码，再由 Stylus 扩展附加到 E 绅士网页上。
 
 ![新版功能](http://ww4.sinaimg.cn/large/6c84b2d6gw1f48jt1uj2hj20xw0f4acx.jpg)
 
 ## 需要先准备的运行环境需求
-1. 用户脚本扩展，用于安装 EhTagBuilder，从翻译数据库生成 CSS。
-   * [![](https://www.mozilla.org/media/img/firefox/favicon.dc6635050bf5.ico)FireFox](http://www.firefox.com) 安装 [![](https://github.com/greasemonkey/greasemonkey/raw/master/skin/icon32.png)GreaseMonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) 扩展。
-   * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium 系安装 [![](https://addons.cdn.mozilla.net/user-media/addon_icons/683/683490-64.png?modified=1463757971)Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=zh-CN) 扩展。
-2. 用户样式扩展，用于运行执行翻译的 CSS。（因为公司被收购后的隐私安全原因，现已不推荐新版Stylish，改用原Stylish开源分支Stylus）
+1. **用户脚本**扩展，用于生成翻译CSS。  
+   * ![](https://www.mozilla.org/media/img/firefox/favicon.e6bb0e59df3d.ico)FireFox 安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/683/683490-32.png?modified=1510244421)Tampermonkey](https://addons.mozilla.org/zh-CN/firefox/addon/tampermonkey/)扩展，已不再对GreaseMonkey提供支持。  
+   * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium系安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/683/683490-32.png?modified=1510244421)Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=zh-CN)扩展。  
+   > 注：使用过程中若弹出联网要求，请允许本脚本的所有网络请求（允许域名），否则无法正常使用。
+   * 其他浏览器参见：[安装一个用户脚本管理器](https://greasyfork.org/zh-CN#home-step-1)
+2. **用户样式**扩展，用于在网页中显示CSS。
    * ![](https://www.mozilla.org/media/img/firefox/favicon.e6bb0e59df3d.ico)FireFox 安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/814/814814-32.png?modified=1513644252)Stylus](https://addons.mozilla.org/zh-CN/firefox/addon/styl-us/)扩展。
-   * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium系、Vivaldi安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/814/814814-32.png?modified=1513644252)Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)扩展。 
+   * ![](http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif)Chromium系安装[![](https://addons.cdn.mozilla.net/user-media/addon_icons/814/814814-32.png?modified=1513644252)Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)扩展。 
    * 其他浏览器见[![](https://cdn.add0n.com/icons/stylus32.png)Stylus官网](https://add0n.com/stylus.html)页面底部，或者你直接在浏览器扩展商店搜，实在找不到也可以用![](https://addons.cdn.mozilla.net/user-media/addon_icons/2/2108-32.png?modified=1510496050)Stylish。
 
 
@@ -49,5 +51,3 @@ Wiki 编辑者在保存 Wiki 页面的时候就刷新了，不需重复刷新。
 ### EhTagTranslator Copyright(C) 2016 by Mapaler
 
 此程序是免费软件。你可以将它根据“GNU 通用公共许可证第三版(GPLv3)”重新分发和/或修改。[LICENSE](../blob/master/LICENSE)
-
-如果你想分发你修改后的程序，但是你不想要公布修改后的源代码，请与我联系。
