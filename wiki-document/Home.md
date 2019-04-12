@@ -117,7 +117,7 @@ Wiki 中英文名只能填写真实标签部分
 * [微博相册图片地址批量获取工具](https://greasyfork.org/scripts/18036)
 
 #### 缩略图用法
-见[[标签翻译辅助工具使用说明|EhTagSyringe#缩略图工具]]
+见[[标签翻译辅助工具使用说明|ETTWikiHelper#缩略图工具]]
 
 ### 本地编辑 Wiki 方法
 会使用 [Git](https://git-scm.com) 的朋友可以选择本地编辑 Wiki。由于 GitHub 只允许有可写权限的账户编辑 Wiki，所以请向项目管理者寻求项目私钥（[Issue 水楼](../issues/3)发帖并留邮箱）。  
