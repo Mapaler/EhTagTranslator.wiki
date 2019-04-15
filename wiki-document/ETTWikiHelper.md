@@ -37,3 +37,12 @@
 1. 搜索标签并回车将会自动附加到原始输入框，最后手动点击一次“Tag”按钮即可提交所有标签。  
 ![增加标签4](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-Add4.png)  
 1. 不支持搜索翻译数据库内不存在的标签，需要添加未收录标签请直接在原始输入框输入。
+
+v1.2.0版本的新功能：
+* 支持简单猜测中文
+  1. 输入含有的中文  
+![猜测增加标签1](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-GuessAdd1.png)
+  1. 回车后会自动填入第一个包含输入文字的标签  
+![猜测增加标签2](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-GuessAdd2.png)
+* 支持记录窗体位置与透明度，如果窗体因为特殊情况消失不见了，可以从菜单重置窗体。  
+![重置窗体](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-Reset.png)
