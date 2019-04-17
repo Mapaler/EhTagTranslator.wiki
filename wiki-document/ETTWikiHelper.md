@@ -46,3 +46,9 @@ v1.2.0版本的新功能：
 ![猜测增加标签2](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-GuessAdd2.png)
 * 支持记录窗体位置与透明度，如果窗体因为特殊情况消失不见了，可以从菜单重置窗体。  
 ![重置窗体](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-Reset.png)
+
+v1.3.0版本的新功能：
+* 自动缩短标签命名空间，以最短形式插入。由于原始标签输入框限定一次最多提交200字符，因此使用短名可以一次提交更多标签。  
+![原始完整标签](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-ShortTag1.png)
+![缩短为短标签](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-TagEditer-ShortTag2.png)
+* 当标签搜索框为空时按下回车，会自动提交原始标签输入框。
