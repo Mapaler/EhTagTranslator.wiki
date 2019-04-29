@@ -40,7 +40,7 @@
 | puella magi madoka magica | 魔法少女小圆 | ![魔法少女小圆](https://ehgt.org/fe/02/fe02fd2a2494a1447b5ac4604b2e49747ab79110-1454774-3500-2447-jpg_l.jpg)![魔法少女小圆](https://ehgt.org/50/89/5089bdadbbc02fe83fa6d41adcb73bd84868cfc2-1530892-2489-3500-jpg_l.jpg) |  |
 | puella magi madoka magica side story magia record | 魔法纪录 魔法少女小圆外传 | 《魔法纪录 魔法少女小圆外传》（日语：マギアレコード 魔法少女まどか☆マギカ外伝，简称“マギレコ”），简称“魔法纪录”，又译“魔法记录”，是改编自电视动画《魔法少女小圆》的智能手机角色扮演游戏。是由f4samurai制作、Aniplex营运。于2017年8月22日上线。 | [维基百科](https://zh.wikipedia.org/zh-cn/魔法紀錄_魔法少女小圓外傳) (\*) |
 | toradora | 龙与虎 | ![图](# "https://ehgt.org/ed/23/ed2308ca97f9b5c4baa2e9443f41a36f5bc569a9-5840611-2150-3025-png_l.jpg")![图](https://ehgt.org/92/84/92844666eb565c37c4713a46aef93f82e8538881-4209124-2138-3000-jpg_l.jpg)![图](https://ehgt.org/49/e8/49e8946e3c5bc06c87dca62ad9806525bd8a6e02-345835-1121-1600-jpg_l.jpg) |  |
-| lotte no omocha | 露蒂的玩具 | ![露蒂的玩具](https://www.kadokawa.com.tw/Upload/product_201210291805161.jpg) |  |
+| lotte no omocha | 露蒂的玩具 | ![露蒂的玩具](https://ehgt.org/9d/86/9d86b0bd8abe756f7b07f95199ce1c81982dabda-74851-319-450-jpg_l.jpg) | [维基百科](https://zh.wikipedia.org/zh-cn/%E8%98%BF%E9%BB%9B%E7%9A%84%E5%BE%8C%E5%AE%AE%E7%8E%A9%E5%85%B7) |
 | sword art online | 刀剑神域 | ![劳模](# "https://ehgt.org/47/c8/47c84877aab92bb5458b970b1549fef79bbfbb36-904651-1097-1600-jpg_250.jpg")![劳模](# "https://ehgt.org/82/51/8251e69ed64cf8569d6f68235681d0782883408f-1323325-2128-3021-jpg_250.jpg") |  |
 | sword art online alternative gun gale online | 刀剑神域外传Gun Gale Online | 《刀剑神域外传Gun Gale Online》（日语：ソードアート・オンライン オルタナティブ ガンゲイル・オンライン，英语：Sword Art Online Alternative Gun Gale Online）是时雨泽惠一所撰的《刀剑神域》系列外传小说，黑星红白负责绘画插画，川原砾监修。2014年底起电击文库开始出版，中文正体版由台湾角川发行。以川原砾创作《刀剑神域》小说中的“幽灵子弹”篇中的线上游戏Gun Gale Online（GGO）作为基础。 | [维基百科](https://zh.wikipedia.org/zh-cn/刀劍神域外傳Gun_Gale_Online) (\*) |
 | to love-ru | 出包王女 | To LOVEる -とらぶる-<br>![出包王女](# "https://ehgt.org/29/81/2981cebb2fb76ca4203fbeb11e953bd48354134e-3337994-2151-3099-jpg_l.jpg")![图](https://ehgt.org/4b/db/4bdb998c60aca38332bdbb28360d72d631d36c37-343520-1134-1600-jpg_l.jpg)![图](# "https://ehgt.org/6c/83/6c83940f7cb6bc7838aaa1b88a71a899c3682463-1602431-1130-1600-jpg_l.jpg")![图](# "https://ehgt.org/ce/1e/ce1ecd136d0eb869f3d01582f2cdfd7b15802779-298206-1132-1600-jpg_l.jpg") |  |
@@ -208,7 +208,7 @@
 | canaan | 迦南 | 《CANAAN》，中译迦南，是以日本视觉小说游戏《428 ～被封锁的涩谷～》的世界观为基础，相当于其续作的，以中国上海为舞台，由TYPE-MOON担当脚本及人设，P.A.WORKS公司制作的一部电视动画，共13集。2009年7月4日－2009年9月26日在日本播放。最初发表的标题为“428 the animation”。 同名的漫画也在《月刊CompAce》上开始连载。此外，电视动画播毕后，还有3部相关的剧场版计划上映。 |  |
 | tsukihime | 月姬 | 《月姬》（日语：つきひめ）是日本同人社团TYPE-MOON在2000年推出的一款十八禁美少女游戏，平台为个人电脑的Windows操作系统。 |  |
 |  | ▲Type-Moon 系列 |  |  |
-| kimi no na wa. | 你的名字。 | ![](https://ehgt.org/56/d8/56d88d700dc005eef3823e4101cbd8065617b634-1345847-2088-3000-jpg_l.jpg) |  |
+| kimi no na wa. | 你的名字。 | ![](https://ehgt.org/56/d8/56d88d700dc005eef3823e4101cbd8065617b634-1345847-2088-3000-jpg_l.jpg) | [维基百科](https://zh.wikipedia.org/zh/%E4%BD%A0%E7%9A%84%E5%90%8D%E5%AD%97%E3%80%82) |
 | mashiro iro symphony | 纯白交响曲 | ![](https://ehgt.org/2a/40/2a40760644cf3f5f830d8d528c8dbf97a214f26c-4285636-4384-6077-jpg_l.jpg) |  |
 |  | ▼勇者斗恶龙 系列 |  |  |
 | dragon quest | 勇者斗恶龙 |  |  |
@@ -260,7 +260,7 @@
 | astro boy | 铁臂阿童木 |  |  |
 | detective conan | 名侦探柯南 |  |  |
 | ore twintail ni narimasu. | 我，要成为双马尾 |  |  |
-| kiss x sis | 亲吻姐姐 |  |  |
+| kiss x sis | 亲吻姐姐 | ![](https://ehgt.org/18/e5/18e5dd8273861e75506bac1425663e770e8ed401-80806-470-660-jpg_l.jpg) | [维基百科](https://zh.wikipedia.org/wiki/Kiss%C3%97sis) |
 | kimikiss | 君吻 |  |  |
 | super sonico | 超级索尼子 |  |  |
 |  | ▼最终幻想 系列 |  |  |
@@ -408,7 +408,7 @@
 | super mario brothers | 超级马里奥兄弟 |  |  |
 | spider-man | 蜘蛛侠 | 穷人靠变异系列的典范。 |  |
 | gunsmith cats | 猫眼女枪手 |  |  |
-| puzzle and dragons | 智龙迷城 | 《龙族拼图》（日语：パズル&ドラゴンズ，英语：Puzzle & Dragons，中国大陆译作“智龙迷城”，港台译作“龙族拼图”）是日本Gungho线上娱乐开发的智慧型手机游戏。此游戏是一个结合了角色扮演游戏及宝石消除游戏元素进行战斗的益智游戏。宝石消除的游戏模式是参考Dungeon Raid设计的，和宝石方块类似；而游戏的战斗模式则与神奇宝贝系列相似。此游戏于台港澳受关注，并因此引致不少疑似抄袭其游戏模式的手机游戏出现。包括台港澳地区另一大受欢迎的游戏《神魔之塔》等。<br>游戏曾获6个类别的“Fami通Award 2012”奖项、“CEDEC AWARDS 2012”最佳游戏设计奖、“Fami通Award 2013”优秀奖、Google Play 2014上半年度最佳卡牌游戏、2014巴哈姆特游戏大赏手机暨平板游戏金赏等殊荣。<br>![logo][https://pad.gungho.jp/member/common/img/top_v2/logo.png]![图](https://ehgt.org/d5/8b/d58ba39868d868672d0cc8f82635a6f81f35761b-248224-1024-886-jpg_l.jpg)![图](# "https://ehgt.org/af/4f/af4f916057e82146ed2e1505db8061618cad3404-74510-600-399-jpg_l.jpg") | [日版官方网站](https://pad.gungho.jp/member/index.html) [日版官方推特](https://twitter.com/pad_sexy) |
+| puzzle and dragons | 智龙迷城 | 《龙族拼图》（日语：パズル&ドラゴンズ，英语：Puzzle & Dragons，中国大陆译作“智龙迷城”，港台译作“龙族拼图”）是日本Gungho线上娱乐开发的智慧型手机游戏。此游戏是一个结合了角色扮演游戏及宝石消除游戏元素进行战斗的益智游戏。宝石消除的游戏模式是参考Dungeon Raid设计的，和宝石方块类似；而游戏的战斗模式则与神奇宝贝系列相似。此游戏于台港澳受关注，并因此引致不少疑似抄袭其游戏模式的手机游戏出现。包括台港澳地区另一大受欢迎的游戏《神魔之塔》等。<br>游戏曾获6个类别的“Fami通Award 2012”奖项、“CEDEC AWARDS 2012”最佳游戏设计奖、“Fami通Award 2013”优秀奖、Google Play 2014上半年度最佳卡牌游戏、2014巴哈姆特游戏大赏手机暨平板游戏金赏等殊荣。<br>![logo](https://pad.gungho.jp/member/common/img/top_v2/logo.png)![图](https://ehgt.org/d5/8b/d58ba39868d868672d0cc8f82635a6f81f35761b-248224-1024-886-jpg_l.jpg)![图](# "https://ehgt.org/af/4f/af4f916057e82146ed2e1505db8061618cad3404-74510-600-399-jpg_l.jpg") | [日版官方网站](https://pad.gungho.jp/member/index.html) [日版官方推特](https://twitter.com/pad_sexy) |
 | senki zesshou symphogear | 战姬绝唱Symphogear |  |  |
 | shaman king | 通灵王 |  |  |
 | gegege no kitarou | 怪怪怪的鬼太郎 |  |  |
@@ -1400,6 +1400,7 @@
 | komi-san wa komyushou desu. | 古见同学有交流障碍症 | 《古见同学有交流障碍症》（日语：古見さんは、コミュ症です）是日本漫画家小田智仁所创作的校园搞笑漫画，于2016年开始在小学馆周刊少年Sunday杂志第25期开始连载。 | [维基百科](https://zh.wikipedia.org/wiki/%E5%8F%A4%E8%A6%8B%E5%90%8C%E5%AD%B8%E6%9C%89%E4%BA%A4%E6%B5%81%E9%9A%9C%E7%A4%99%E7%97%87) (*) |
 | kaguya-sama wa kokurasetai | 辉夜大小姐想让我告白 | 《辉夜大小姐想让我告白~天才们的恋爱头脑战~》（日语：かぐや様は告らせたい〜天才たちの恋愛頭脳戦〜）是日本漫画家赤坂アカ以恋爱喜剧为题材，创作的校园漫画作品，现于《周刊YOUNG JUMP》连载中。 | [维基百科](https://zh.wikipedia.org/wiki/%E8%BC%9D%E5%A4%9C%E5%A7%AC%E6%83%B3%E8%AE%93%E4%BA%BA%E5%91%8A%E7%99%BD~%E5%A4%A9%E6%89%8D%E5%80%91%E7%9A%84%E6%88%80%E6%84%9B%E9%A0%AD%E8%85%A6%E6%88%B0~) (*) |
 | watashi ni tenshi ga maiorita | 天使降临到我身边！ | 《天使降临到我身边！》（日语：私に天使が舞い降りた!）是椋木ななつ创作的日本四格漫画作品。2016年11月18日于《Comic百合姬》的2017年1月号开始连载。改编的电视动画由动画工房制作，于2019年1月至3月间播放。 | [维基百科](https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%BD%BF%E9%99%8D%E8%87%A8%E5%88%B0%E6%88%91%E8%BA%AB%E9%82%8A%EF%BC%81) (*) |
+| darkest dungeon | 暗黑地牢 |  |  |
 
 
 <!--TEMPLATE: 

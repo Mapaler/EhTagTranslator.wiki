@@ -181,7 +181,6 @@
 | kanna | かん奈 |  |  |
 | fujutsushi | 风术师 |  |  |
 | fubuki poni | 風吹ぽに |  |  |
-| yari ashito | 大枪苇人 |  |  |
 | ouma tokiichi | 逢魔刻壹 |  |  |
 | momonoki fum | 百乃木富梦 |  |  |
 | miito shido | 三糸シド |  |  |
@@ -2372,6 +2371,11 @@
 | zheng | Zheng |  |  |
 | yukimoto shuuji | 雪本愁二 |  |  |
 | omaru gyuunyuu | 牛乳うまお |  |  |
+| nekonekokoneko | ねこねここねこ | ねこねここねこ（二見パラン） | [pixiv](https://www.pixiv.net/member.php?id=2973809) |
+| torajima tao | 虎島タオ |  | [twitter](https://twitter.com/torajimatao) |
+| mr.takealook | Mr.takealook |  |  |
+| isobe maki | イソベマキ |  |  |
+| sensouji kinoto | 浅草寺きのと |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
