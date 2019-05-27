@@ -44,10 +44,11 @@ Copyright (c) 2017 EhTagTranslator-Wiki. Permission is granted to copy, distribu
 | invisible | 透明 | 一个透明人参与了性行为。 |  |
 | multiple arms | 多臂 | 一个人拥有两条以上的手臂。 |  |
 | multiple breasts | 多对乳房 | 一个人拥有两个以上的乳房。 |  |
-| muscle | 肌肉 | 肌肉发达的角色。<br>![例](# "https://ehgt.org/b6/95/b695742563ba01d5cabcc8224125b0714fd1656b-330115-1097-1920-jpg_250.jpg") |  |
+| muscle | 肌肉 | 肌肉发达的角色。<br>![例](https://ehgt.org/b6/95/b695742563ba01d5cabcc8224125b0714fd1656b-330115-1097-1920-jpg_250.jpg) |  |
 | muscle growth | 肌肉成长 | 肌肉产生或变大。 |  |
 | stretching | 拉伸 | 拉伸（如四肢）超出正常人能做到的范围。不要用到任何应该标记为触手(tentacles)的地方 。 |  |
-| tailjob | 尾巴性交 | 用尾巴模拟性器官。 |  |
+| tailjob | 尾交 | 用尾巴模拟性器官。 |  |
+| wingjob | 翼交 | 用翅膀模拟性器官。 |  |
 | wings | 翅膀 | 人类身上明显的翅膀。不应用于天使(angel)、恶魔(demon)、恶魔女孩(demon girl)、仙女(fairy)、鸟人(harpy)、怪物(monster)或怪屋女孩(monster girl)（除非另有意外）。 |  |
 |  | === 身体 > 其他改变 === |  |  |
 | absorption | 吸收 | 吸收某人或某物。可能由吞食(vore)或入阴(unbirth)引发。 |  |
@@ -164,8 +165,8 @@ Copyright (c) 2017 EhTagTranslator-Wiki. Permission is granted to copy, distribu
 | body painting | 身体绘画 | 在脸或身体上大面积地绘画。不应与身体写作(body writing)混淆。<br>![图](# "https://ehgt.org/0a/43/0a43c6624ee32e6e35ec85639dea712e8dc5eced-2619393-1812-2560-jpg_l.jpg")![图](# "https://ehgt.org/2c/e1/2ce1e69969b7d80d47a3bc1e071bbe87ed1fcd85-576865-1120-1600-jpg_l.jpg")![图](# "https://ehgt.org/01/3b/013bf3f6b731ef04cfa72b30e8708e887e5240d7-9015914-2124-2900-png_l.jpg") |  |
 | dark skin | 肤色黝黑 | 棕色或黑色的肤色。不应与晒痕(tanlines)混淆。<br>![图](# "https://ehgt.org/92/76/927631cd39fcd83a4009307daedf7f6f11ac6570-4933769-2450-3510-jpg_l.jpg") |  |
 | freckles | 雀斑 | 在皮肤表面上彼此靠近的许多小的色素斑点。通常在脸上，但也可以在身体的其他地方。 |  |
-| full body tattoo | 全身纹身 | 皮肤上的永久标记/图案，通常用墨水完成。必须非常突出或很大。 |  |
 | gyaru | 辣妹 | 各种用来尽可能看起来不是日本人的方式，包括美黑、漂发、美甲、浓妆、假睫毛。 |  |
+| large tattoo | 全身纹身 | 皮肤上的永久标记/图案，通常用墨水完成。必须足够突出以覆盖至少一半肢体或脸部。也可由许多小型纹身累积以满足条件。不应与裆部纹身(crotch tattoo)混淆。 |  |
 | scar | 瘢痕 | 皮肤上的痕迹或灼伤。 必须非常突出。 |  |
 | skinsuit | 皮物 | 穿着另一个人的皮，并成为穿戴者的皮。一般为用黑魔法将少女杀死变成皮，或高科技生产的能让男性变成女性的皮。不应与连体紧身衣(bodysuit)或全身套装(kigurumi)相混淆。<br>![图](https://ehgt.org/97/03/9703837dbabcace22bc8b383a7a017c1397d42af-164824-715-1027-jpg_l.jpg)![图](https://ehgt.org/52/8b/528b1e3af289fefbea220f2c9dcbbf11047145ab-5808937-2124-3031-jpg_l.jpg)![图](https://ehgt.org/ef/da/efdacde3c7ebd28aeaf5f31de61e4c4491cad4af-776928-962-1365-jpg_l.jpg) |  |
 | tanlines | 晒痕 | 浅浅的可见的线，通常来自衣服，由日光浴导致。不得与肤色黝黑(dark skin)混淆。<br>![图](# "https://ehgt.org/d6/a8/d6a86a4e2a3d78d869d1f7da6a80e9ab3bf4d319-1264624-1200-1600-jpg_l.jpg") |  |
@@ -192,6 +193,7 @@ Copyright (c) 2017 EhTagTranslator-Wiki. Permission is granted to copy, distribu
 |  | === 头部 > 头发 === |  |  |
 | arfo | 爆炸头 | 蓬松或浓密的毛发向上生长，形成球，苔藓或云层的形状，并围绕主人的头部。 |  |
 | bald | 秃顶 | 头上没有或几乎没有头发。不用于地精(goblin)、兽人(orc)或其他不应有头发的非人生物。不应与光头(shaved head)混淆。 |  |
+| hair buns | 丸子头 | 收集大量头发并将其固定成一个或多个圆形束。 |  |
 | hairjob | 发丝交 | 使用头发来创造性快感。<br>![图](# "https://ehgt.org/53/85/5385305164c046531f67e624c8ab6b6548892f87-313562-1024-600-jpg_l.jpg")![图](# "https://ehgt.org/36/b4/36b41fcb78076891de44313bfbb2de2781b39769-266194-1024-600-jpg_l.jpg")![图](# "https://ehgt.org/c5/da/c5dab0380314b1c913caa7fd23508bf596ae5d57-230376-1024-600-jpg_l.jpg")![图](# "https://ehgt.org/13/4b/134bcabd321c030600014a83367161f4f7987996-90842-800-600-jpg_l.jpg")![图](# "https://ehgt.org/a4/d1/a4d111f59dd0ae631bec2d555391de7c89293904-455879-846-1200-jpg_l.jpg")![图](# "https://ehgt.org/6f/9a/6f9aa29b3b2d73c5fc758c9ffd1712c7ea9df95e-660941-800-600-png_l.jpg") |  |
 | pixie cut | 精灵头 | 短发型，通常顶部朝向脸部刷，侧面被剪短并且不会到达耳朵下方，而背部可能从颈部向下。 |  |
 | ponytail | 马尾辫 | 将大部分的头发往后集中，用一个胶圈或其它的可以扎发的装饰品，将辫子扎起来竖在半空中的造型。当有两条辫子时使用双马尾(twintails)。<br>![图](# "https://ehgt.org/ba/a9/baa962267380ffa55387a435ee20969a2f505fbf-1535769-2080-3000-jpg_l.jpg")![图](# "https://ehgt.org/90/59/9059c5448ffc26d84fcb4243e7cea3d8b543370e-3566701-1400-2000-png_l.jpg")![图](# "https://ehgt.org/b3/5b/b35bae207393348b691308e32532d7209af88de3-7439492-2147-3037-png_l.jpg") |  |
@@ -258,10 +260,12 @@ Copyright (c) 2017 EhTagTranslator-Wiki. Permission is granted to copy, distribu
 |  | == 手臂 == |  |  |
 | armpit licking | 腋下舔 | 舔某人腋下的行为，只舔手臂时不适用。 |  |
 | armpit sex | 腋交 | 使用腋下部位刺激阴茎。<br>![图](# "https://ehgt.org/c4/91/c491218c3d729855f977561184422d3b3f4eeb04-298381-1024-600-jpg_l.jpg")![图](# "https://ehgt.org/20/fe/20fe982104c0c8d8f530a57fd31944f7c9677c36-815500-1280-720-png_l.jpg")![图](# "https://ehgt.org/f0/4f/f04fd8d3c273eaed496c3a6490b39512d9a6ebf8-230372-1024-600-jpg_l.jpg")![图](# "https://ehgt.org/6b/39/6b3947bcb02aca236fbffbc399d1d164db4077d1-694322-750-1000-png_l.jpg") |  |
+| hairy armpits | 腋毛 | 必须足以形成一个毛球。 |  |
+|  | === 手臂 > 手 === |  |  |
 | fingering | 指法 | 使用手指产生性快感。不应在自慰(masturbation)时使用。男性版本是前列腺按摩(prostate massage)。<br>![图](# "https://ehgt.org/a3/4c/a34cdf87840b6962988b6566cd2337694118470d-8474240-4059-2852-png_l.jpg")![图](# "https://ehgt.org/8d/47/8d477a3b24d049b1b0eaae033f39a023a2c78f60-13283736-4059-2852-png_l.jpg") |  |
 | fisting | 拳交💪 | 将拳头插入阴道或肛门。<br>![图](# "https://ehgt.org/bb/e0/bbe0dec8de4cf3912770e4ad38337a7d8b60aace-256432-800-600-jpg_l.jpg")![图](# "https://ehgt.org/0a/50/0a5071b7fce6d006d5b12320bd343de18dd1b83b-824589-1024-768-png_l.jpg")![图](# "https://ehgt.org/41/d0/41d0182099098eaa7dc04257d7caca56392776f3-436838-650-540-png_l.jpg") |  |
+| gloves | 手套 | 覆盖手和手指的衣服。可以向肩部延伸至手臂。 |  |
 | handjob | 打手枪 | 为其他人手淫。不应与自慰(masturbation)混淆。<br>![图](# "https://ehgt.org/02/bf/02bf048f87962fc90c905c2cec2c4201904c0b89-196591-768-1024-jpg_l.jpg")![图](# "https://ehgt.org/f4/44/f444e6b60f0e10a1c68223d8b9c8c936ee3d3ac9-343233-800-600-jpg_l.jpg")![图](# "https://ehgt.org/d0/ce/d0ce13f5b7d8f358ecf86c6e1a843003ee0f0f21-228098-1056-990-jpg_l.jpg") |  |
-| hairy armpits | 腋毛 | 必须足以形成一个毛球。 |  |
 |  | == 胸部 == |  |  |
 |  | === 胸部 > 乳房 === |  |  |
 | big areolae | 大乳晕 | 应至少达到乳房表面积的1/3。 |  |
@@ -322,6 +326,7 @@ Copyright (c) 2017 EhTagTranslator-Wiki. Permission is granted to copy, distribu
 | birth | 出产 | 生物诞生的过程，在此之前一般会怀孕(pregnant)。 |  |
 | cervix penetration | 子宫颈穿透 | 明显从女性的宫颈贯穿进子宫。很可能与透视(x-ray)标签结合使用。<br>![宫颈穿透](# "https://ehgt.org/25/56/2556f01cc2037920b0d2d62e2bcc9dcd63f808b1-83562-850-463-jpg_l.jpg") |  |
 | clit growth | 阴蒂生长 | 阴蒂生长的过程，可能成为大阴蒂(big clit)。 |  |
+| clit insertion | 阴蒂插入 | 将阴蒂插入阴道或肛门。 通常涉及大阴蒂(big clit)。依照被插入的一方标记命名空间。 |  |
 | cunnilingus | 舔阴 | 用嘴刺激阴道引起性唤起。<br>![图](# "https://ehgt.org/19/8c/198cf5dece28a54874b1eaf7f9ab9556ac2da1ad-8583726-4059-2852-png_l.jpg")![图](# "https://ehgt.org/64/9f/649f43b281fed639fdec5d4ed959a2afe450822b-8828370-4059-2852-png_l.jpg")![图](# "https://ehgt.org/1f/54/1f54b2b0ea557531b60e95e32e51d195196f104f-9179353-3453-2461-png_l.jpg")![图](# "https://ehgt.org/b2/8f/b28fb3a7513e1417aacb77ff332df2a76a05565d-7473702-4059-2852-png_l.jpg") |  |
 | defloration | 破处 | 女性失去了处女的过程。经常包括轻微出血。不应该与丧失童贞(virginity)标签混淆，因为此标签只用于男性。需要有足够的证据支持。<br>![图](# "https://ehgt.org/62/b0/62b01a817c641f4ef3a997361d85ba2517ec2f9b-230031-800-600-jpg_l.jpg")![图](# "https://ehgt.org/57/5c/575c9a3f3cb9df168de07eb1553e94be9fe89a4f-172648-800-600-jpg_l.jpg")![图](# "https://ehgt.org/5e/f8/5ef8e819c30abe0ff0a0e09d05726915430f58a7-555054-800-600-png_l.jpg")![图](# "https://ehgt.org/ce/1d/ce1d4b2fe689efc515bb91a5721fe9054f75463b-167173-800-600-jpg_l.jpg")![图](# "https://ehgt.org/b7/f1/b7f129252d10c86d4a0c02f56cb8d1cf4852c7d2-173094-800-600-jpg_l.jpg")![图](# "https://ehgt.org/56/cf/56cf069873df083b893095dfc762546b56038104-838789-1280-720-png_l.jpg")![图](# "https://ehgt.org/ec/96/ec96849a5d2b16f49812efceed7e882924ebb0d4-900084-1280-720-png_l.jpg")![图](# "https://ehgt.org/f8/e0/f8e06e0efd8217128c96c7e907acf001ba891857-586999-800-600-png_l.jpg") |  |
 | multiple vaginas | 多阴道 | 拥有多个阴道。 |  |
@@ -540,18 +545,20 @@ Copyright (c) 2017 EhTagTranslator-Wiki. Permission is granted to copy, distribu
 |  | == 上下文 == |  |  |
 | blackmail | 勒索 | 通过威胁或披露信息迫使他人提供性爱的行为。 |  |
 | coach | 教练 | 身体训练的指导者。 |  |
-| dickgirls only | 纯扶她 | 在画廊中的所有性行为、迷恋或亲密的性交互之间都严格限定为扶她。要求至少两个扶她进行交互。 |  |
-| females only | 纯女性⚢ | 在画廊中的所有性行为、迷恋或亲密的性交互之间都严格限定为女性。要求至少两个女性进行交互。扶她(futanari)和人妖♂(shemale)不算在内。<br>![图](# "https://ehgt.org/52/05/520502597b498281b359d33aa1fa087d32853f18-231578-350-500-jpg_l.jpg")![图](https://ehgt.org/96/93/969337239526475abf4de645576256bc11c14ba0-3084919-1425-2000-png_l.jpg)![图](https://ehgt.org/2b/e2/2be25ce7bafbc429d3e3ab852a9f11960b22dd6a-7572892-1800-2527-png_l.jpg) |  |
 | impregnation | 受孕 | 怀孕(pregnant)的过程。 |  |
 | prostitution | 援交 | 以性换钱的行为。通常包括以某种挑逗的方式穿衣。 |  |
-| sole dickgirl | 单扶她 | 只有一个扶她(futanari)或人妖♂(shemale)参与了整个画廊的所有性爱或恋物癖活动。 |  |
-| sole female | 单女主 | 只有一个女性参与了整个画廊的所有性爱或恋物癖活动。扶她(futanari)或人妖♂(shemale)不算在内。 |  |
 | teacher | 教师 | 角色作为教师参与。 |  |
 | tomboy | 假小子 | 一个女孩模仿男性的穿着、行为和言辞，但没有掩饰自己的性别。当她试图掩饰自己的性别时，有可能与异性装(crossdressing)共存。 |  |
 | tutor | 家庭教师 | 向校外的学生提供私人学术援助的人士。 |  |
+| vtuber | 虚拟主播 | 主要出现于在线视频平台的原创虚拟化身。 |  |
 | widow | 寡妇 | 另一半（婚配或长期相处）已经死亡的女性。必须在画廊本身中以文本或视觉方式明确确定死者及其死亡。 |  |
 | yandere | 病娇 | 动机来自于强迫的爱的精神病的行为。包括骚扰或劫持感兴趣的人；恐吓或伤害感知到的对手。如果有任何性活动，此人必须直接参与其中。 |  |
 | yuri | ![百合花](http://wx4.sinaimg.cn/large/6c84b2d6gy1fdgtgf1qs6g200p00c05l.gif)百合 | 至少两个女性之间的性行为。不用于扶她(futanari)/人妖♂(shemale)和女性间的性行为或非色情内容。如果有一幕场景揭示一个角色是扶她，以前的仍然可以算作百合。不用于混合性别乱交(group)。<br>同义词：女同性恋(dyke)、女上女(girl on girl)和蕾丝边(lesbians)<br>![图](# "https://ehgt.org/d5/c4/d5c4b4200236de185597b699bc34f92af9c7ad65-12259079-2132-3028-png_l.jpg")![图](# "https://ehgt.org/b2/8f/b28fb3a7513e1417aacb77ff332df2a76a05565d-7473702-4059-2852-png_l.jpg")![图](# "https://ehgt.org/d4/93/d493b6addbac0ef3111497b52a00ac2d4a877a42-746063-1200-1684-jpg_l.jpg")![图](# "https://ehgt.org/5f/da/5fda36473f20f35f18183f10c151fa4b027dbdd1-1196044-4355-3000-jpg_l.jpg")![图](# "https://ehgt.org/4e/7b/4e7b15a24f525cc511cd7a174caeb7d3f05bb93b-1235318-2124-3000-jpg_l.jpg") |  |
+|  | === 上下文 > 全画廊 === |  |  |
+| dickgirls only | 纯扶她 | 在画廊中的所有性行为、迷恋或亲密的性交互之间都严格限定为扶她。要求至少两个扶她进行交互。 |  |
+| females only | 纯女性⚢ | 在画廊中的所有性行为、迷恋或亲密的性交互之间都严格限定为女性。要求至少两个女性进行交互。扶她(futanari)和人妖♂(shemale)不算在内。<br>![图](# "https://ehgt.org/52/05/520502597b498281b359d33aa1fa087d32853f18-231578-350-500-jpg_l.jpg")![图](https://ehgt.org/96/93/969337239526475abf4de645576256bc11c14ba0-3084919-1425-2000-png_l.jpg)![图](https://ehgt.org/2b/e2/2be25ce7bafbc429d3e3ab852a9f11960b22dd6a-7572892-1800-2527-png_l.jpg) |  |
+| sole dickgirl | 单扶她 | 只有一个扶她(futanari)或人妖♂(shemale)参与了整个画廊的所有性爱或恋物癖活动。 |  |
+| sole female | 单女主 | 只有一个女性参与了整个画廊的所有性爱或恋物癖活动。扶她(futanari)或人妖♂(shemale)不算在内。 |  |
 |  | === 上下文 > 不忠 === |  |  |
 | cheating | 出轨 | 另一半与别人的伴侣发生性关系。如果性行为是违背自己的意愿（例如强奸(rape)），不应标记。不用于换妻(swinging)。不应与NTR(netorare)混淆。（性主角这方是主动的） |  |
 | netorare | NTR | 另一个人的配偶/伴侣不忠并且被戴绿帽子的意识到的情况。或这个故事显然是为了引发被戴绿帽子的人的嫉妒或同感时也可以接受。不应与出轨(cheating)混淆。（性主角这方是被动的） |  |
