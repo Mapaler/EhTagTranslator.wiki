@@ -2420,6 +2420,7 @@
 | arakure | あらくれ |  |  |
 | tsuzura kuzukago | 葛籠くずかご |  |  |
 | seto yuuki | 世徒ゆうき |  |  |
+| namaribou nayonayo | 鉛棒なよなよ |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
