@@ -2421,6 +2421,8 @@
 | tsuzura kuzukago | 葛籠くずかご |  |  |
 | seto yuuki | 世徒ゆうき |  |  |
 | namaribou nayonayo | 鉛棒なよなよ |  |  |
+| amasaka takashi | 天坂 隆志 |  |  |
+| kazuma | 和真 |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
