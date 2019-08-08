@@ -394,8 +394,8 @@
 | mizuho | 瑞穗 | No.251 |  |
 | okinami | 冲波 | No.252 |  |
 | kazagumo | 风云 | No.253 |  |
-| arashi | 岚‎‎ | No.254 |  |
-| hagikaze | 萩风‎ | No.255 |  |
+| arashi | 岚 | No.254 |  |
+| hagikaze | 萩风 | No.255 |  |
 | oyashio | 亲潮 | No.256 |  |
 | yamakaze | 山风 | No.257 |  |
 | umikaze | 海风 | No.258 |  |
@@ -2712,7 +2712,7 @@
 | taro aso | 麻生太郎 |  |  |
 | abraham lincoln | 亚伯拉罕·林肯 |  |  |
 | george w. bush | 乔治·沃克·布什 | 小布什 |  |
-| osama bin laden | 奥萨马·本·拉登 | 奥萨玛·本·穆罕默德·本·阿瓦德·本·拉登（阿拉伯语：أسامة بن محمد بن عوض بن لادن‎‎，拉丁转写：Usāmah bin Muḥammad bin Awaḍ bin Lādin，1957年3月10日－2011年5月2日） |  |
+| osama bin laden | 奥萨马·本·拉登 | 奥萨玛·本·穆罕默德·本·阿瓦德·本·拉登（阿拉伯语：أسامة بن محمد بن عوض بن لادن，拉丁转写：Usāmah bin Muḥammad bin Awaḍ bin Lādin，1957年3月10日－2011年5月2日） |  |
 | adolf hitler | 阿道夫·希特勒 |  |  |
 | anne frank | 安妮·弗兰克 | 安内莉斯·玛丽·“安妮”·弗兰克 （德语：Annelies Marie "Anne" Frank；德语音标：[anɛliz maʁi anə fʁɑnk] （帮助·关于），1929年6月12日－1945年3月9日），生于德国法兰克福，犹太人，二战犹太人大屠杀中最著名的受害者之一，得年15岁，1999年入选《时代杂志》“20世纪全世界最具影响力的100个人”，一颗编号为5535的小行星以她命名为“5535 Annefrank”。她在2004年票选最伟大的荷兰人当中，排名第八，次于第七伟大的荷兰民族英雄兼海上战神德·鲁伊特。 | [维基百科](https://zh.wikipedia.org/wiki/安妮·弗蘭克) (\*) |
 | lusamine | 露莎米奈 |  |  |
@@ -2731,8 +2731,10 @@
 | hiro | 广 | 《DARLING in the FRANXX》中的男主<br>![图](https://ehgt.org/e5/ca/e5cafa474efe6c9d48f5e0c5177e354b04f7a4d0-573112-825-1100-jpg_l.jpg)![图](https://ehgt.org/87/56/87561fcbbc77b3350fe3aa53edf273b470bbd2a9-2734834-4758-6958-jpg_l.jpg) |  |
 | alice liddell | 爱丽丝·李道尔 | 著名童话《爱丽丝梦游仙境》、《爱丽丝镜中奇遇记》的原型。本特指该两部作品中的爱丽丝，及以其为原型的同人创作。<br>![图](https://ehgt.org/b5/15/b51545866372092a6e2db208579f418e0e857188-1493475-3826-3000-jpg_l.jpg)![图](https://ehgt.org/33/12/331267956bb3a28b408dbced2ffeeefba372b19e-12775398-4407-6217-jpg_l.jpg)![图](https://ehgt.org/25/2f/252f5c17ce6c9601dd8e612a4b35788d6eb162db-336583-1080-1512-jpg_l.jpg) |  |
 | cinderella | 辛德瑞拉 | 童话故事《灰姑娘》中的女主人公角色名 |  |
-| noa himesaka | 姬坂乃爱 | 姬坂乃爱是由椋木七津创作的漫画《天使降临到我身边!》及其衍生作品的登场角色。<br>![图](https://img.moegirl.org/common/8/81/Himesakanoa.jpg) | [萌娘百科](https://zh.moegirl.org/姬坂乃爱) |
-| miyako hoshino | 星野宫子 | 星野宫子（日语：星野 みやこ）是由椋木七津创作的漫画《天使降临到我身边!》及其衍生作品的登场角色。<br>![图](https://img.moegirl.org/common/e/ea/B03533fa828ba61e8870797d4c34970a314e59c1.png) | [萌娘百科](https://zh.moegirl.org/星野宫子) |
+| noa himesaka | 姬坂乃爱 | 小学5年级，与日向同年的转学生。星野家隔壁的邻居，称宫子为“宫小姐”。极度自恋，觉得自己很可爱，也喜欢别人称赞自己很可爱，会因为宫子对花的可爱称赞多于自己而感到忌妒。<br>![图](https://img.moegirl.org/common/8/81/Himesakanoa.jpg) | [萌娘百科](https://zh.moegirl.org/姬坂乃爱) |
+| miyako hoshino | 星野宫子 | 星野日向的姐姐，大学1年级，设计专业科系，宅女。个性内向怕生，不擅与人交际。对白咲花一见钟情，遇到与花有关的事情会很兴奋。擅长制作COSPLAY服与甜点。<br>![图](https://img.moegirl.org/common/e/ea/B03533fa828ba61e8870797d4c34970a314e59c1.png) | [萌娘百科](https://zh.moegirl.org/星野宫子) |
+| hana shirosaki | 白咲花 | 小学5年级，日向的同学。称宫子为“姐姐”，对宫子的初次印象是个危险的人。个性冷静，非常喜欢吃甜点，谈到甜点就会变得很兴奋。审美观与常人不同，喜欢各种奇怪卡通人物的周边产品。 | [萌娘百科](https://zh.moegirl.org/白咲花) |
+| hinata hoshino | 星野日向 | 小学5年级，星野宫子的妹妹，花的同学。称宫子为“宫姐”。个性开朗活泼，姐控，十分喜欢宫子，认为宫子无所不能，喜欢跟人夸奖宫子，导致宫子在别人眼中是个完美形象的人。常要求跟宫子一起睡觉，但睡相非常的差。<br>![图](https://img.moegirl.org/common/7/77/星野日向.jpg) | [萌娘百科](https://zh.moegirl.org/星野日向) |
 
 
 <!--TEMPLATE: 

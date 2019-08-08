@@ -1549,6 +1549,10 @@
 | sex syndrome | Sex Syndrome |  |  |
 |  | ▲ 其他游戏公司 |  |  |
 |  | ▼ 未分类 |  |  |
+| nuko majin | ぬこ魔神 |  |  |
+| uni no tane | うにの種 |  |  |
+| gunjou robot | 群青ロボット |  |  |
+| hyper dropkick | はいぱーどろっぷきっく |  |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
