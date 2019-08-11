@@ -1,5 +1,6 @@
 ﻿E 绅士翻译注射器💉
 ======================
+> 该项目已停止更新，请使用 [EhSyringe](https://github.com/EhTagTranslation/EhSyringe) 代替。
 
 将 E 绅士标签翻译成中文，**并注入到E站体内**
 
