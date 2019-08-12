@@ -1,4 +1,10 @@
-﻿### 规则简要
+﻿# 已迁移
+该项目及翻译数据库已迁移到 GitHub 组织 [EhTagTranslation](https://github.com/EhTagTranslation)。本项目及 Wiki 即日起停止更新。
+
+需要安装新的翻译工具，请移步 [EhTagTranslation/EhSyringe](https://github.com/EhTagTranslation/EhSyringe)；想要提供或使用新的翻译，请移步 [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database)。
+
+
+### 规则简要
 **表格格式规则**
 * 表格行书写格式为 `| 英文名 | 中文名 | 简介 | 外部链接 |`。
 * 一行的书写不允许换行，单元格内需要换行请输入 `<br>` ，需要输入 `|` 字符时请用 `\|`，需要输入 `\` 字符时请用 `\\`。

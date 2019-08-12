@@ -1,4 +1,10 @@
-﻿# E 绅士标签构建者
+﻿# 已迁移
+该项目及翻译数据库已迁移到 GitHub 组织 [EhTagTranslation](https://github.com/EhTagTranslation)。本项目及 Wiki 即日起停止更新。
+
+需要安装新的翻译工具，请移步 [EhTagTranslation/EhSyringe](https://github.com/EhTagTranslation/EhSyringe)；想要提供或使用新的翻译，请移步 [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database)。
+
+
+# E 绅士标签构建者
 EhTagBuilder 简称 "ETB"。
 
 翻译实现方式：ETB 先获取 Wiki 数据库网页，获得翻译数据，生成对应格式的 CSS 代码，再由 Stylus 扩展附加到 E 绅士网页上。
