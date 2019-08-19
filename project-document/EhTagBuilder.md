@@ -3,13 +3,13 @@
 
 需要安装新的翻译工具，请移步 [EhTagTranslation/EhSyringe](https://github.com/EhTagTranslation/EhSyringe)；想要提供或使用新的翻译，请移步 [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database)。
 
-
+本脚本仍然可用，若仍需使用本脚本，请参考下方说明，在新数据库页面更新数据。
 # E 绅士标签构建者
 EhTagBuilder 简称 "ETB"。
 
-翻译实现方式：ETB 先获取 Wiki 数据库网页，获得翻译数据，生成对应格式的 CSS 代码，再由 Stylus 扩展附加到 E 绅士网页上。
+翻译实现方式：ETB 先获取数据库网页，获得翻译数据，生成对应格式的 CSS 代码，再由 Stylus 扩展附加到 E 绅士网页上。
 
-![新版功能](http://ww4.sinaimg.cn/large/6c84b2d6gw1f48jt1uj2hj20xw0f4acx.jpg)
+![预览](http://ww4.sinaimg.cn/large/6c84b2d6gw1f48jt1uj2hj20xw0f4acx.jpg)
 
 ## 需要先准备的运行环境需求
 1. **用户脚本**扩展，用于生成翻译CSS。  
@@ -25,10 +25,9 @@ EhTagBuilder 简称 "ETB"。
 
 ## 使用方法
 ### 生成 CSS
-先到 Sleazy Fork [安装 "EhTagBuilder" 脚本](https://sleazyfork.org/scripts/19619)，油猴可以自动更新脚本。  
-也可以直接在本项目直接访问源码安装。
+先到 Sleazy Fork [安装 "EhTagBuilder" 脚本](https://sleazyfork.org/scripts/19619)，也可以直接在本项目直接访问源码安装。
 
-之后本项目页面下即会显示操作菜单（没有就刷新）。  
+之后[新数据库](https://github.com/EhTagTranslation/Database)页面下即会显示操作菜单（没有就刷新）。  
 ![操作菜单](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/project-document/images/etb-menu.png)
 
 点击“生成 CSS”，程序运行后会生成窗口显示输出的用户样式。  
@@ -36,22 +35,18 @@ EhTagBuilder 简称 "ETB"。
 
 保存 CSS 后，ETB 脚本就不是必要的了，甚至可以卸载脚本与脚本扩展。（下次更新数据库则需要再重新安装）
 
-你甚至还可以自己不安装，在别人安装了的电脑上生成 CSS 安装到自己的浏览器。
+你在其他的电脑上生成 CSS 安装到自己的浏览器。
 
 ### 安装 CSS
 Stylus 新建一个样式，然后选择导入 Mozilla 格式。  
 ![输出窗口](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/project-document/images/etb-chrome.png)
 
 ### 更新数据库
-在本项目页面重新获取数据库生成 CSS
+在[新数据库](https://github.com/EhTagTranslation/Database)页面重新获取数据库生成 CSS
 
 编辑原有的 CSS 样式，仍然选择导入 Mozilla 格式，然后选择覆盖即可。
 
 在同一页面上不会重复获取数据库，需要重新获取数据库先刷新页面再获取。  
-Wiki 编辑者在保存 Wiki 页面的时候就刷新了，不需重复刷新。若不确定，观察运行程序是否会出现获取进度窗口即可。
-
-## 编辑 Wiki 添加翻译
-详见[[译文数据库介绍|Home]]
 
 ## License | 许可协议
 ### EhTagTranslator Copyright(C) 2016 by Mapaler

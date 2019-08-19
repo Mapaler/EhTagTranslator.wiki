@@ -14,6 +14,8 @@
 获得MD图片格式
 * 点击“隐”，即可直接复制得 `![图](# "图片网址")`  
 获得隐藏的MD图片格式
+* 点击“限”，即可直接复制得 `![图](## "图片网址")`  
+获得R18G限制级的MD图片格式
 
 ![预览](https://raw.githubusercontent.com/wiki/Mapaler/EhTagTranslator/wiki-document/images/ETTWikiHelper-Thumbnail-Preview.png)
 
