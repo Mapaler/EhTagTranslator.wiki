@@ -3,10 +3,9 @@
 
 需要安装新的翻译工具，请移步 [EhTagTranslation/EhSyringe](https://github.com/EhTagTranslation/EhSyringe)；想要提供或使用新的翻译，请移步 [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database)。
 
-
-E 绅士翻译注射器💉
-======================
-> 该项目已停止更新，请使用 [EhSyringe](https://github.com/EhTagTranslation/EhSyringe) 代替。
+本脚本仍然可用，若仍需使用本脚本，请参考下方说明，在**新数据库页面**更新数据。
+# E 绅士翻译注射器💉
+> 该项目已停止更新，需保持最新功能请使用 [EhSyringe](https://github.com/EhTagTranslation/EhSyringe) 代替。
 
 将 E 绅士标签翻译成中文，**并注入到E站体内**
 
@@ -41,7 +40,7 @@ EhTagSyringe 是 EhTagTranslator 主项目下走功能全面、开箱即用路�
 1. 安装 EhTagSyringe
    * [访问 SleazyFork 来安装 "EhTagSyringe" 脚本](https://sleazyfork.org/scripts/33136)
 1. 获取/更新翻译数据
-   * 点击顶部操作菜单（没有找到请刷新页面）  
+   * 在[**新数据库页面**](https://github.com/EhTagTranslation/Database)点击顶部操作菜单（没有找到请刷新页面）  
      ![image](https://user-images.githubusercontent.com/5716100/30308161-1f7c0022-9749-11e7-9702-7f607254d158.png)
    * 选择“生成 CSS”
    * 等待获取完毕
